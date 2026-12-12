@@ -1,6 +1,6 @@
 ---
 id: 03-guidance
-status: pending
+status: done
 depends_on: [02-reuse]
 touches:
   - "AGENTS.md"
@@ -13,7 +13,7 @@ touches:
 lane: none
 gate: "test -s plans/test-ci-coverage/records/review.md && cmp .agents/skills/review/SKILL.md .claude/skills/review/SKILL.md && python3 scripts/plan_preflight.py --all"
 requirements: [R3]
-evidence: ""
+evidence: "Verified identical read-only skills and fixed-snapshot independent Terra review with no material findings. Reverified the exact preflight gate. Prompt-quality evaluation remains outside the measured claim."
 ---
 
 # Write maintenance rules and review the candidate

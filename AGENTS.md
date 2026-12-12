@@ -14,6 +14,19 @@ User instructions take precedence over repository guidance. When sources conflic
 instruction, this file, `docs/design/`, the named plan, domain documentation and references,
 `memory/`, implementation and tests, historical notes.
 
+<!-- BEGIN SHARED IMPLEMENTATION RULE -->
+## Implementation rule
+
+Before planning or changing code, confirm the need and trace the callers and data. Choose a solution in this order: existing repository code, standard library or platform features, installed dependencies, then a small complete implementation. Justify each new dependency, abstraction or option with a current requirement. Remove obsolete code when the contract permits it. Preserve security, accessibility, validation, error handling, correctness and effective tests.
+<!-- END SHARED IMPLEMENTATION RULE -->
+
+## Test maintenance and review
+
+- Load and validate shared metadata once per relevant run or isolated worker. Keep each test's mutable files, state and environment isolated. If a longer-lived cache is needed, test refresh and isolation against changed, missing and invalid inputs.
+- Before adding a test, check the existing assertion owner and boundary. Preserve distinct positive and negative cases. When retiring an assertion, map it to its retained owner and update the links from every requirement and gate it covers.
+- Run the applicable full gate: `python3 scripts/plan_preflight.py --all`, `python3 -m unittest discover -s tests -v`, and `python3 scripts/check_context.py`. The hosted preflight job runs only the first command. Record the exact candidate revision, commands, results and skips with reasons. A skipped, missing or failed required check is not a pass.
+- For a fresh review, provide the repository rules, requirements, fixed base and candidate snapshot, patch and evidence to the read-only review workflow. Record findings, decisions, repairs, verification and limits; preserve earlier decisions across review rounds.
+
 ## Context ownership
 
 - Universal rules belong here.

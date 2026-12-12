@@ -1,6 +1,6 @@
 ---
 id: 02-reuse
-status: pending
+status: done
 depends_on: [01-baseline]
 touches:
   - "plans/test-ci-coverage/records/assertions.md"
@@ -12,7 +12,7 @@ touches:
 lane: none
 gate: "test -s plans/test-ci-coverage/records/assertions.md && test -s plans/test-ci-coverage/records/reuse.md && python3 scripts/plan_preflight.py --all"
 requirements: [R2]
-evidence: ""
+evidence: "Verified all 12 unchanged assertion owners. The scratch touch-overlap case failed with the intended diagnostic; local unittest, local context and exact plan preflight passed. No measured need for caching or test consolidation."
 ---
 
 # Reuse metadata and consolidate equivalent assertions
