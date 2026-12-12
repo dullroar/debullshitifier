@@ -1,10 +1,5 @@
 # Review decision record
 
-Status: pending fresh read-only review of a fixed candidate snapshot. This draft is not a review finding or an approval.
+A fresh Terra reviewer inspected the read-only snapshot and diff from `2b5076f2c2e1f56581547cb71f3f4ce497d6b9e9` to `b1501ffc0465d48d985c8c6d0c1da563e60e456e`. The scope included requirements R1–R4, records and maintenance guidance. The reviewer reported no material findings. The measured no-change decision reflects one read per preflight step, distinct local context checks and independent unit test boundaries.
 
-- Base: `2b5076f2c2e1f56581547cb71f3f4ce497d6b9e9` (baseline).
-- Candidate: to be fixed and recorded by the operator after this draft is incorporated. Current parent before guidance: `847253e`.
-- Scope: plan requirements R1–R4, baseline and assertion records, no-change reuse decision, maintenance guidance, review skills and workflow parity. Supply repository rules, plan, patch and evidence without publication credentials.
-- Prior decision: no parser, test, prompt or workflow implementation change; measured preflight reads each step once per invocation. See [reuse](reuse.md) and [assertions](assertions.md).
-- Review rounds, verified findings and repairs: pending. Record each material finding with invariant, location, reproduction, consequence, smallest repair and verification; retain decisions across rounds.
-- Unresolved: independent review and exact candidate hosted evidence. Checks skipped by reviewer: not yet known. No model-quality claim is made.
+The orchestrator accepted the decision to keep the prompt, scripts, tests and workflow. The reviewer inspected evidence without running checks or evaluating prompt quality. The orchestrator verified the unchanged source trees and reran the step gate. The paired local runs, scratch regression check and exact hosted evidence are recorded separately.
