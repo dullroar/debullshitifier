@@ -15,3 +15,11 @@ All commands exited zero, unittest ran 12 tests with no skips in each run, and c
 A clean fixture scratch mutation changed one concurrent step's touch to match another and caused preflight to return exit 1 with the intended overlap diagnostic; see [reuse](reuse.md). No assertions were removed. This probe does not cover every possible regression. The independent reviewer reported no material findings and did not run checks or assess model output quality.
 
 Hosted exact-candidate status: **pending**. Baseline hosted success is documented in [baseline](baseline.md); it is not evidence for the later candidate. Refresh the branch rules and inspect the final head, workflow run, checkout and job conclusion before claiming hosted verification or merging. Missing, stale, skipped, neutral and failed checks are not successful evidence. No live prompt evaluation or vendor calls were performed.
+
+## Hosted implementation candidate
+
+[PR #6](https://github.com/dullroar/debullshitifier/pull/6) had base `2b5076f2c2e1f56581547cb71f3f4ce497d6b9e9`, implementation head `8a3fb27d7fea12a666904368521a07131701edf3` and synthetic candidate `e4f533fab38ff39e4ef655db8a0cf295247e75a0`. The candidate had the recorded base and head parents and its tree matched the head tree.
+
+- `.github/workflows/plan-preflight.yml` attempt 1 completed with `preflight` (success). [Actions run](https://github.com/dullroar/debullshitifier/actions/runs/49014636214)
+
+The archive update requires an independent exact-head run before merge. The PR keeps that final hosted result and merge record.
