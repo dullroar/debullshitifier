@@ -10,7 +10,7 @@ Reduce repeated parsing, fixture construction and equivalent assertions where th
 
 Default branch `main`. These entries come from the tracked tree. Confirm branch protection, exact checks, timings and the complete local inventory in step 01.
 
-- [.github/workflows/plan-preflight.yml](../../.github/workflows/plan-preflight.yml) runs on pull_request, push with jobs preflight. Entry points include `python3 scripts/plan_preflight.py --all`.
+- [.github/workflows/plan-preflight.yml](../../../.github/workflows/plan-preflight.yml) runs on pull_request, push with jobs preflight. Entry points include `python3 scripts/plan_preflight.py --all`.
 
 Time the plan preflight and the separate local index, link and plan checks. Investigate duplicate front matter reads across `scripts/check_context.py`, `scripts/check_plan.py` and `scripts/plan_preflight.py` only when they run against the same tree. Use `tests/test_plan_preflight.py` as the guard for malformed and overlapping plan fixtures.
 
