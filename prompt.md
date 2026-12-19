@@ -91,7 +91,10 @@ State the requested action, purchase, vote, approval, belief, concession, or tol
 ### Bullshit detector
 Use a table:
 
-Original languageTranslationWhat is missing or unprovenQuote only the most revealing phrases; do not reproduce large portions of copyrighted text.
+| Original language | Translation | What is missing or unproven |
+| --- | --- | --- |
+
+Quote only the most revealing phrases; do not reproduce large portions of copyrighted text.
 
 ### Claims check
 For each material claim, label it:
